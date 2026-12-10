@@ -1,0 +1,181 @@
+Privacy Policy
+
+Effective Date: December 9, 2026
+Last Updated: December 9, 2026
+
+1. Overview
+
+This Privacy Policy describes how[BOT NAME] ("the Bot") handles information when providing access to a private medical-reference retrieval-augmented generation ("RAG") system through Discord.
+
+The Bot is privately operated and is not intended for general public use. Access is restricted to the Bot's owner and any person specifically authorized by the owner.
+
+The Bot is designed to provide informational and reference access to medical material through Hermes and the connected RAG system.
+
+This Privacy Policy applies only to information processed by the Bot itself. Discord, Hermes, hosting providers, model providers, and other third-party services may process information under their own respective privacy policies and terms.
+
+2. Information the Bot May Process
+
+Depending on how the Bot is configured and used, it may process the following information.
+
+Discord Information
+
+The Bot may receive information made available through Discord that is necessary to operate its commands and features, such as:
+
+Discord user ID;
+username or display name;
+server, channel, or interaction identifiers;
+commands sent to the Bot;
+messages intentionally provided to the Bot;
+prompts and questions; and
+other information necessary to process an interaction.
+
+The precise information available to the Bot depends on its Discord configuration and permissions.
+
+Discord's Developer Policy restricts the use of API Data to purposes necessary for an application's stated functionality.
+
+RAG Queries
+
+When you submit a medical-reference question, the Bot may process the query through the connected Hermes/RAG infrastructure in order to retrieve relevant reference material and generate a response.
+
+Processing may therefore involve:
+
+Discord → Bot → Hermes → RAG/retrieval system → AI/model service → Bot → Discord
+
+This describes the intended logical workflow. Actual infrastructure should be documented here if it differs.
+
+Medical Reference Material
+
+The RAG system contains medical reference material provided or selected by its operator.
+
+Reference documents may be indexed, divided into searchable representations, embedded, retrieved, or otherwise processed as necessary for RAG functionality.
+
+The medical knowledge base is not intended to function as a patient medical-record database.
+
+3. Sensitive Medical Information
+
+Do not submit identifiable patient information, protected health information ("PHI"), patient medical records, or other sensitive personal healthcare information to the Bot unless the entire system has been separately evaluated and configured for the legal and security requirements applicable to that information.
+
+The Bot's private or single-user status does not itself constitute a representation that the system is compliant with HIPAA or any other healthcare privacy or security regime.
+
+Where possible, medical queries should use general or appropriately de-identified information.
+
+4. How Information Is Used
+
+Information processed by the Bot is used to provide and maintain its intended functionality, including to:
+
+receive and process Bot commands;
+understand submitted medical-reference questions;
+search the private RAG knowledge base;
+retrieve relevant source material;
+provide retrieved context to the configured AI system;
+generate responses;
+troubleshoot errors and maintain the service; and
+protect the Bot and associated infrastructure from unauthorized access or abuse.
+
+Discord API Data will not knowingly be used for purposes unrelated to the Bot's stated functionality.
+
+Discord's current Developer Policy states that applications may not request, access, or use API Data for purposes outside what is necessary to provide their stated functionality.
+
+5. AI Processing
+
+The Bot uses artificial intelligence in conjunction with its medical-reference RAG system.
+
+A prompt may be combined with information retrieved from the private knowledge base before being provided to the configured model or inference system.
+
+Depending on the deployment, processing may occur through Hermes and/or additional infrastructure or model providers.
+
+Operator note: Before publishing this policy, replace this paragraph with the actual model/API/provider arrangement if any third party receives prompt or retrieved-context data.
+
+6. Information Storage
+
+The Bot may store or temporarily process information necessary for operation, depending on its implementation.
+
+Possible categories include:
+
+configuration information;
+RAG documents and indexes;
+vector embeddings or other retrieval data;
+operational or diagnostic logs;
+Discord identifiers; and
+queries or responses, if logging is enabled.
+
+If prompts and responses are not permanently logged, you should expressly state that here.
+
+No claim is made that Discord messages or other information processed by third-party services are deleted simply because the Bot itself does not retain them.
+
+7. Data Retention
+
+Information under the Bot operator's direct control should be retained only for as long as reasonably necessary to operate, maintain, secure, or troubleshoot the Bot or satisfy applicable legal obligations.
+
+Data that is no longer required should be deleted or de-identified where appropriate.
+
+Retention performed independently by Discord or another service provider is governed by that provider's applicable policies.
+
+8. Sharing of Information
+
+The Bot does not sell personal information.
+
+Information may be transmitted to services necessary to provide the Bot's functionality. Depending on the actual deployment, those services may include:
+
+Discord;
+Hermes or the infrastructure hosting Hermes;
+the RAG/vector database;
+the machine-learning or language-model provider;
+hosting or server providers; and
+logging or monitoring infrastructure.
+
+These providers should be identified by name in the final policy when they receive personal or Discord API data.
+
+Information may also be disclosed where required by applicable law.
+
+9. Security
+
+Reasonable technical and organizational measures may be used to protect the Bot, RAG system, credentials, and stored information against unauthorized access.
+
+However, no internet-connected system can be guaranteed to be completely secure.
+
+Users should not provide Discord passwords, authentication tokens, API keys, private credentials, or other secrets to the Bot.
+
+10. Access Control
+
+The Bot is intended for private use.
+
+Access may be restricted through Discord permissions, application configuration, server restrictions, allowlists, authentication mechanisms, or other technical controls implemented by the operator.
+
+Unauthorized users are not permitted to access the Bot or its underlying medical-reference database.
+
+11. Data Deletion
+
+Because the Bot is intended for private use, requests concerning information stored directly by the Bot may be submitted to the operator using the contact information below.
+
+Where applicable and technically possible, the operator may delete information under the operator's control that is no longer necessary for operation.
+
+Deletion from the Bot's infrastructure does not necessarily cause corresponding information to be deleted from independent third-party platforms such as Discord. Those services maintain their own data practices and policies.
+
+12. Third-Party Services
+
+The Bot depends upon third-party software, infrastructure, or platforms.
+
+These services may have independent privacy practices and terms. This Privacy Policy does not control how an independent third party processes information through its own services.
+
+Use of Discord and Discord API Data is additionally subject to Discord's applicable developer policies.
+
+13. Medical Privacy and HIPAA
+
+The Bot is a medical-reference system, not an electronic health record, patient portal, or healthcare provider.
+
+Unless expressly stated otherwise following an appropriate assessment, the Bot should not be considered HIPAA-compliant or suitable for storing or processing PHI.
+
+Nothing in this Privacy Policy represents that use of Discord, Hermes, the RAG system, or any connected AI provider satisfies HIPAA or another healthcare privacy or security requirement.
+
+14. Children's Privacy
+
+The Bot is not intentionally designed to collect personal medical information from children.
+
+Access to and use of Discord remains subject to Discord's applicable eligibility requirements, terms, and policies.
+
+15. Changes to This Policy
+
+This Privacy Policy may be updated when the Bot's functionality, infrastructure, RAG system, third-party providers, or data practices change.
+
+The date at the beginning of this Privacy Policy identifies the current version.
