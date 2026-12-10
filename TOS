@@ -1,0 +1,146 @@
+Terms of Service
+
+Effective Date: December 9, 2026
+Last Updated: December 9, 2026
+
+1. Introduction
+
+These Terms of Service ("Terms") govern access to and use of[BOT NAME] ("the Bot"), a private Discord application connected to Hermes and a custom retrieval-augmented generation ("RAG") system containing medical reference material.
+
+The Bot is privately operated and is not offered as a public service. Access is restricted to the Bot's owner and any person the owner expressly authorizes.
+
+By using the Bot, you agree to these Terms.
+
+2. Purpose
+
+The Bot is designed to retrieve, organize, summarize, and generate responses based on medical reference material available through its connected RAG system.
+
+The Bot is intended solely as a reference, research, and informational tool.
+
+It is not intended to:
+
+diagnose any disease, injury, or medical condition;
+prescribe or recommend treatment for a particular patient;
+replace professional medical judgment;
+provide emergency medical services;
+establish a physician-patient or other healthcare-provider relationship; or
+serve as the sole basis for a medical or healthcare decision.
+
+Information produced by an AI system may be incomplete, outdated, incorrectly retrieved, misinterpreted, or generated inaccurately.
+
+Medical information obtained through the Bot should therefore be independently verified against appropriate authoritative sources before it is relied upon.
+
+3. Private Access
+
+The Bot is a private application.
+
+Access may be granted, restricted, suspended, or revoked by the owner at any time and without notice.
+
+You may not attempt to:
+
+obtain unauthorized access to the Bot;
+circumvent its authentication or authorization controls;
+access the underlying RAG database without authorization;
+extract or systematically reproduce the reference database;
+interfere with the Bot, Hermes, Discord, or associated infrastructure; or
+make the Bot available to another person without authorization.
+4. Medical and Emergency Disclaimer
+
+The Bot does not provide medical advice.
+
+Outputs are generated for informational and reference purposes and should not be treated as a diagnosis, prescription, treatment plan, or individualized medical recommendation.
+
+If you believe you or another person may be experiencing a medical emergency, do not rely on the Bot. Contact appropriate emergency services or a qualified healthcare professional.
+
+5. Patient Information and PHI
+
+Unless the complete deployment has been specifically reviewed and configured for the applicable healthcare privacy requirements, do not submit protected health information ("PHI"), personally identifiable patient information, medical records identifying a patient, or other sensitive healthcare information to the Bot through Discord.
+
+The fact that the Bot itself is private does not automatically make Discord messages appropriate for handling regulated medical information.
+
+This restriction does not prevent use of appropriately de-identified medical information or general medical questions, provided that the information cannot reasonably be connected to a particular patient.
+
+6. AI and RAG Limitations
+
+The Bot may use retrieval-augmented generation and artificial intelligence to formulate responses.
+
+These technologies can produce errors, including:
+
+incorrect factual statements;
+incorrect interpretation of retrieved material;
+missing context;
+outdated information;
+incorrect citations or source associations;
+answers unsupported by the underlying references; and
+confident-sounding but inaccurate conclusions.
+
+An answer produced by the Bot is therefore not evidence that the answer is medically correct.
+
+Where accuracy is important, the underlying source material should be reviewed directly.
+
+7. Reference Materials
+
+Documents and information indexed by the RAG system may be subject to copyrights, licenses, database rights, contractual restrictions, or other intellectual-property rights.
+
+Use of the Bot does not transfer ownership of those materials or grant rights beyond those already possessed by the operator or permitted by the applicable license.
+
+The operator is responsible for ensuring that material placed into the private knowledge base is obtained and used lawfully.
+
+8. Discord and Third-Party Services
+
+The Bot operates through Discord and may depend upon Hermes, AI/model providers, hosting infrastructure, databases, APIs, or other third-party services.
+
+Use of Discord remains subject to Discord's own terms, policies, and applicable developer requirements. Discord's Developer Terms expressly incorporate its Developer Policy and other applicable Discord terms and documentation.
+
+Availability of the Bot may consequently be affected by third-party services outside the operator's control.
+
+9. Privacy
+
+The Bot may process information technically necessary to provide its functionality, potentially including Discord identifiers, commands or prompts submitted to the Bot, retrieved reference material, and operational or error information depending on the implementation.
+
+A separate Privacy Policy should describe exactly what the deployed Bot collects, stores, transmits, retains, and deletes.
+
+Discord's developer requirements emphasize proper handling of API Data and limit its use to purposes necessary for the application's stated functionality.
+
+10. Security
+
+Reasonable efforts may be made to limit unauthorized access to the Bot and its underlying systems. However, no software, AI system, database, network, or third-party platform can be guaranteed to be completely secure or continuously available.
+
+Authentication credentials, API keys, bot tokens, database credentials, and other secrets must not be intentionally disclosed through the Bot.
+
+11. Acceptable Use
+
+The Bot may only be used for lawful purposes consistent with its private medical-reference function.
+
+The Bot must not be used to:
+
+violate applicable law;
+obtain unauthorized access to systems or information;
+intentionally expose another person's confidential medical information;
+misrepresent AI output as a verified professional medical opinion; or
+violate applicable Discord terms or policies.
+12. No Warranty
+
+To the maximum extent permitted by applicable law, the Bot and its outputs are provided"AS IS" and "AS AVAILABLE" without warranties of any kind.
+
+No guarantee is made regarding the accuracy, completeness, reliability, availability, currency, or suitability of any response or retrieved information.
+
+13. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Bot's owner or operator will not be liable for losses or damages arising from reliance upon AI-generated responses, inaccurate or incomplete information, unavailable services, lost data, or unauthorized use of the Bot.
+
+Nothing in these Terms excludes liability that cannot legally be excluded.
+
+14. Changes
+
+These Terms may be updated when the Bot, RAG system, connected services, applicable requirements, or intended use changes.
+
+The "Last Updated" date at the beginning of these Terms will identify the current version.
+
+Continued use after an update constitutes acceptance of the revised Terms.
+
+15. Termination
+
+Access to the Bot may be terminated or disabled at any time.
+
+Upon termination, access to the Bot and its private RAG functionality may immediately cease.
